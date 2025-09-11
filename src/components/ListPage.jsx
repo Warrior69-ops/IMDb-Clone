@@ -20,7 +20,7 @@ function MediaCard({ item, mediaType }) {
         </Link>
         <div className="card-body">
           <h5 className="card-title text-light">{item.title || item.name}</h5>
-          <p className="text-muted">⭐ {item.vote_average?.toFixed(1)} / 10</p>
+          <p className="text">⭐ {item.vote_average?.toFixed(1)} / 10</p>
           <Link to={`/details/${type}/${item.id}`} className="btn" style={{ backgroundColor: 'var(--primary-color)' }}>
             View Details
           </Link>
@@ -90,3 +90,4 @@ function ListPage({ title, apiEndpoint, mediaType }) {
 }
 
 export default ListPage;
+
